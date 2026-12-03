@@ -6,6 +6,31 @@ This repository documents my personal Ubuntu Linux home lab. I originally built 
 
 I used AI assistance and online resources to help configure several services. My goal is to better understand these technologies, improve my troubleshooting skills, and document what I learn.
 
+## Project Documentation
+
+This repository documents the configuration, management, and monitoring of my Ubuntu Linux home lab.
+
+The documentation is organized into the following sections:
+
+| Documentation | Description |
+|---|---|
+| [Hardware](hardware.md) | Server hardware specifications, CPU, RAM, and storage. |
+| [Ubuntu Setup](ubuntu-setup.md) | Ubuntu installation and operating system configuration. |
+| [Docker and Portainer](docker-portainer.md) | Container management using Docker and Portainer. |
+| [Monitoring](monitoring.md) | Prometheus, Grafana, cAdvisor, and Node Exporter monitoring. |
+| [Game Servers](game-servers.md) | AMP configuration, Minecraft, and Palworld server management. |
+| [Networking and Security](networking-security.md) | Network configuration, firewall rules, port forwarding, and Tailscale remote access. |
+
+## Monitoring Dashboard Screenshots
+
+### Minecraft AMP Container Monitoring
+
+![Minecraft Monitoring Dashboard](screenshots/minecraft-monitoring.png)
+
+### Ubuntu System Monitoring
+
+![Ubuntu Monitoring Dashboard](screenshots/ubuntu-monitoring.png)
+
 ## Hardware
 
 - **CPU:** Intel Core i7-7700K
