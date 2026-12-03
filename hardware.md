@@ -30,10 +30,15 @@ The Samsung SSD 980 NVMe drive provides approximately 931.5 GiB of total storage
 
 ### Game Server Hosting
 
-- Minecraft (Forge 1.20.1 with mods)
-- Enshrouded
+My home lab currently has two game servers configured through AMP:
+
+- Minecraft (Forge 1.20.1 with 355 mods)
 - Palworld
 - AMP for game server management
+
+Both game server applications are currently stopped, although their AMP Docker containers remain running.
+
+I previously hosted an Enshrouded server, but that instance has since been deleted.
 
 ### Infrastructure Management
 
