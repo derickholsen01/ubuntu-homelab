@@ -25,13 +25,23 @@ I used AI assistance and online resources to help configure several services. My
 - **Tailscale:** Provides private remote access to the server.
 - **Webmin:** Provides web-based Linux server administration.
 
+
 ## Game Servers
 
-I currently use AMP to manage dedicated servers for:
+I use AMP (Application Management Panel) to manage dedicated multiplayer game servers.
 
-- Minecraft (Forge 1.20.1, modded)
-- Enshrouded
-- Palworld
+### Currently Configured
+
+- **Minecraft:** Forge 1.20.1, Forge 47.4.13, 355 mods
+- **Palworld:** Dedicated server managed through AMP
+
+Both game servers are currently stopped, although their AMP Docker containers remain running for management purposes.
+
+### Previously Hosted
+
+- **Enshrouded:** Previously hosted through AMP, but the server has since been deleted.
+
+For additional information, see [Game Server Configuration](game-servers.md).
 
 ## Infrastructure Monitoring
 
