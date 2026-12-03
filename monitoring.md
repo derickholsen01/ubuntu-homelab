@@ -104,6 +104,20 @@ The oldest data may be deleted sooner if the size limit is reached.
 
 I use Grafana to visualize the metrics collected by Prometheus.
 
+## Dashboard Screenshots
+
+### Minecraft Server Monitoring
+
+This custom Grafana dashboard displays Minecraft container CPU usage, RAM consumption, network traffic, and container uptime.
+
+![Minecraft Server Monitoring Dashboard](screenshots/minecraft-monitoring.png)
+
+### Ubuntu System Monitoring
+
+The Node Exporter Full dashboard displays Ubuntu host performance metrics, including CPU usage, memory utilization, network traffic, disk usage, and system uptime.
+
+![Ubuntu System Monitoring Dashboard](screenshots/ubuntu-monitoring.png)
+
 ### Node Exporter Full
 
 This dashboard displays information about the Ubuntu host, including CPU, memory, filesystem, and network performance.
