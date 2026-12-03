@@ -104,36 +104,52 @@ The oldest data may be deleted sooner if the size limit is reached.
 
 I use Grafana to visualize the metrics collected by Prometheus.
 
-## Dashboard Screenshots
-
-### Minecraft Server Monitoring
-
-This custom Grafana dashboard displays Minecraft container CPU usage, RAM consumption, network traffic, and container uptime.
-
-![Minecraft Server Monitoring Dashboard](screenshots/minecraft-monitoring.png)
-
-### Ubuntu System Monitoring
-
-The Node Exporter Full dashboard displays Ubuntu host performance metrics, including CPU usage, memory utilization, network traffic, disk usage, and system uptime.
-
-![Ubuntu System Monitoring Dashboard](screenshots/ubuntu-monitoring.png)
+My monitoring environment includes the Node Exporter Full dashboard and a custom dashboard for monitoring my Minecraft AMP Docker container.
 
 ### Node Exporter Full
 
-This dashboard displays information about the Ubuntu host, including CPU, memory, filesystem, and network performance.
+The Node Exporter Full dashboard displays performance metrics from my Ubuntu host, including:
 
-### Minecraft Server Monitoring
+- CPU usage
+- Memory utilization
+- Filesystem and disk usage
+- Network traffic
+- System uptime
 
-I created a custom Grafana dashboard to monitor my Minecraft Docker container.
+### Minecraft AMP Container Monitoring
+
+I created a custom Grafana dashboard to monitor the Docker container used by my Minecraft AMP instance.
 
 The dashboard includes four panels:
 
-1. **Minecraft RAM Usage:** Displays memory consumption.
-2. **Minecraft CPU Usage:** Displays CPU utilization over time.
-3. **Minecraft Network Traffic:** Displays incoming and outgoing network traffic.
-4. **Minecraft Container Uptime:** Displays how long the Docker container has been running.
+1. **Memory Usage:** Displays memory consumed by the AMP Docker container.
+2. **CPU Usage:** Displays the container's CPU utilization.
+3. **Network Traffic:** Displays incoming and outgoing network traffic.
+4. **Container Uptime:** Displays how long the Docker container has been running.
 
-The dashboard is configured to refresh every 30 seconds.
+The dashboard uses metrics collected by cAdvisor and stored in Prometheus.
+
+It is configured to refresh every 30 seconds.
+
+**Important:** This dashboard monitors the AMP Docker container rather than the Minecraft game server process directly.
+
+The AMP container can remain running even when Minecraft is stopped. Therefore, container uptime does not necessarily represent Minecraft game server uptime.
+
+When Minecraft is running, its resource consumption contributes to the overall Docker container metrics.
+
+## Dashboard Screenshots
+
+### Minecraft AMP Container Monitoring
+
+The following screenshot shows my custom Grafana dashboard for monitoring the Minecraft AMP container.
+
+![Minecraft AMP Container Monitoring Dashboard](screenshots/minecraft-monitoring.png)
+
+### Ubuntu System Monitoring
+
+The following screenshot shows the Node Exporter Full dashboard used to monitor my Ubuntu server.
+
+![Ubuntu System Monitoring Dashboard](screenshots/ubuntu-monitoring.png)
 
 ## Example PromQL Queries
 
