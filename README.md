@@ -99,6 +99,4 @@ I also use the Node Exporter Full dashboard to monitor the Ubuntu host.
 - Explore Windows Server and virtual machines.
 - Practice Linux security hardening.
 
-## Project Documentation
-
 This repository will be updated as I document my existing setup, troubleshoot problems, and learn more about the technologies I'm using.
