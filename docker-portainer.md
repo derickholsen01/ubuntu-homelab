@@ -24,8 +24,8 @@ The following containers were running when I verified my Docker environment:
 
 | Container | Purpose |
 |---|---|
-| AMP_DerickserverFor01 | Minecraft game server |
-| AMP_Plaworldmod01 | Palworld game server |
+| AMP_DerickserverFor01 | AMP container for Minecraft (game server stopped) |
+| AMP_Plaworldmod01 | AMP container for Palworld (game server stopped) |
 | prometheus | Metrics collection and storage |
 | grafana | Monitoring dashboards |
 | node-exporter | Linux host metrics |
@@ -33,6 +33,37 @@ The following containers were running when I verified my Docker environment:
 | portainer | Docker management interface |
 
 These containers run alongside one another on the same Ubuntu host.
+
+## AMP Game Server Containers
+
+I use Docker and AMP (Application Management Panel) to manage my dedicated multiplayer game servers.
+
+Currently, I have two AMP game server containers configured:
+
+| Container | Game | Docker Image | Game Server Status |
+|---|---|---|---|
+| AMP_DerickserverFor01 | Minecraft | cubecoders/ampbase:java | Stopped |
+| AMP_Plaworldmod01 | Palworld | cubecoders/ampbase:wine-stable | Stopped |
+
+Both AMP Docker containers remain running even when the actual game server applications are stopped.
+
+This allows me to manage the game server instances through AMP without restarting the Docker containers.
+
+### Container Status vs. Game Server Status
+
+One important concept I learned is that a running Docker container does not necessarily mean the game server application inside it is running.
+
+For example, when I checked my Minecraft container using:
+
+```bash
+sudo docker stats --no-stream
+```
+
+The Minecraft AMP container was using approximately 352.7 MiB of RAM while the Minecraft game server was stopped.
+
+This helped me understand the difference between Docker container resource usage and actual game server resource usage.
+
+For more information, see [Game Server Configuration](game-servers.md).
 
 ## Portainer
 
